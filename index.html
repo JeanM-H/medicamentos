@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Reto 3 - Entrega de Medicamentos (Sistema)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Reto 2 — Entrega de Medicamentos</h1>
+
+    <section class="panel">
+      <h2>1) Inventario inicial</h2>
+      <label>Existencias Medicamento 1:
+        <input type="number" id="stockMed1" min="0" value="100">
+      </label>
+      <label>Existencias Medicamento 2:
+        <input type="number" id="stockMed2" min="0" value="100">
+      </label>
+      <button id="setStocksBtn">Establecer inventario</button>
+      <p class="note">Nota: modifica la asignación de categorías → medicamentos en el código si quieres otra lógica.</p>
+    </section>
+
+    <section class="panel">
+      <h2>2) Ingresar paciente</h2>
+      <div class="form-row">
+        <label>Presión sistólica:
+          <input type="number" id="sis" placeholder="ej. 135">
+        </label>
+        <label>Presión diastólica:
+          <input type="number" id="dias" placeholder="ej. 85">
+        </label>
+      </div>
+      <div class="actions">
+        <button id="procesarBtn">Procesar paciente</button>
+        <button id="procesarAutoBtn">Simular lista (ejemplo 10 pacientes)</button>
+        <button id="resetBtn" class="danger">Reiniciar</button>
+      </div>
+      <p id="assumptions" class="small"></p>
+    </section>
+
+    <section class="panel">
+      <h2>3) Resultados y control</h2>
+      <div id="stocks" class="info-box">
+        <strong>Existencias:</strong>
+        <span id="med1Display">Medicamento1: -</span>
+        <span id="med2Display">Medicamento2: -</span>
+      </div>
+
+      <div id="stats" class="info-box">
+        <strong>Estadísticas:</strong>
+        <div id="statsContent">No se han procesado pacientes.</div>
+      </div>
+
+      <div id="log" class="log"></div>
+    </section>
+
+    <footer class="credits">
+      <small>Hecho según el enunciado: ingreso de existencias + lecturas de presión por paciente + descuento hasta agotar existencias.</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
